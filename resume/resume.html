@@ -18,9 +18,13 @@ p{margin:0}
 ul{margin:3px 0 0;padding-left:18px}
 li{margin:1px 0}
 .skills li{margin:2px 0}
-.job{margin-top:8px;break-inside:avoid}
+.job{margin-top:8px}
+.job-head,.role-line{break-after:avoid}
+li{break-inside:avoid}
 .job-head{display:flex;justify-content:space-between;font-weight:700}
 .job-sub{font-style:italic}
+.role-line{display:flex;justify-content:space-between;font-style:italic}
+.certs{columns:2;column-gap:22px;font-size:9.4pt}.certs li{break-inside:avoid}
 </style>
 </head>
 <body>
@@ -35,23 +39,25 @@ li{margin:1px 0}
 <ul class="skills">
 <li><b>AI Agent &amp; LLM Quality:</b> Agent &amp; LLM Evaluation, LLM-as-a-judge, Agent Trajectory Evaluation, Tool-call Correctness, RAG Evaluation, Hallucination Detection, Prompt &amp; Model Regression, Prompt Injection Testing, Red Teaming</li>
 <li><b>AI Platforms &amp; Eval Tooling:</b> Strands Agents, Amazon Bedrock, Amazon Bedrock AgentCore, LangSmith, RAGAS, AWS</li>
-<li><b>Test Automation:</b> Playwright, Cypress, Selenium WebDriver, BDD / Cucumber, Testim.io, Page Object Model, API Testing Frameworks, Rest Assured, Postman</li>
+<li><b>Test Automation:</b> Playwright, Cypress, Selenium WebDriver, BDD / Cucumber, Testim.io, Tricentis Tosca, RPA (UiPath, Automation Anywhere), Page Object Model, API Testing Frameworks, Rest Assured, Postman</li>
 <li><b>Performance &amp; Reliability:</b> JMeter, BlazeMeter, Lighthouse, Load &amp; Stress Testing, API Performance Testing</li>
-<li><b>Quality Engineering Practice:</b> Spec-driven Development, Synthetic Test Data, Test Strategy &amp; Planning, Shift-left Testing, Regression / Smoke / Sanity, Integration &amp; System Testing, Exploratory, Security, Black-box and Manual Testing</li>
+<li><b>Quality Engineering Practice:</b> Spec-driven Development, Synthetic Test Data, Test Strategy &amp; Planning, Shift-left Testing, Regression / Smoke / Sanity, Integration &amp; System Testing, Exploratory, Security, Penetration, Black-box and Manual Testing, Root Cause Analysis</li>
 <li><b>Languages, CI/CD &amp; Tooling:</b> Java, JavaScript, SQL, Maven, CI/CD, Jenkins, GitHub, TestRail, JIRA, Databricks</li>
 <li><b>Leadership &amp; Delivery:</b> Team Leadership, Mentoring &amp; Coaching, Release Management, Bug Triage, Quality Metrics &amp; Reporting, Stakeholder Communication, Agile / Scrum, Project Management</li>
 </ul>
 
 <h2>Professional Experience</h2>
 <div class="job">
-<div class="job-head"><span>Mastercard</span><span>01/2022 – Present</span></div>
-<p class="job-sub">Senior Software Engineer / Team Lead | Pune, India</p>
+<div class="job-head"><span>Mastercard | Pune, India (Hybrid)</span><span>01/2022 – Present</span></div>
+<p class="role-line"><span>Senior Software Engineer | Team Lead</span><span>02/2025 – Present</span></p>
+<p class="role-line"><span>Software Engineer II</span><span>01/2022 – 02/2025</span></p>
 <ul>
 <li>Led cross-functional testing strategies for SDE, SEQ and SRE teams, improving overall productivity and software quality.</li>
 <li>Managed complete release cycles for high-traffic platforms across manual, automated, performance and security testing.</li>
 <li>Built and deployed an AI testing lifecycle using Playwright and BDD for automated regression and model evaluation.</li>
 <li>Evaluated AI agents built with Strands Agents on Amazon Bedrock and Amazon Bedrock AgentCore, covering response quality, tool use and guardrails.</li>
 <li>Created agent and LLM evaluation pipelines with LangSmith to test agent trajectory and tool correctness, and to guard against prompt injection.</li>
+<li>Introduced RAG evaluation with RAGAS to measure context recall, answer relevancy and hallucination risk.</li>
 <li>Designed API testing frameworks with Rest Assured and Postman, backed by synthetic test data for realistic, privacy-safe coverage.</li>
 <li>Applied spec-driven development so requirements map directly to automated tests and CI quality gates.</li>
 <li>Developed frontend automation suites with Cypress and Playwright; ran web performance audits with Lighthouse and load tests with JMeter and BlazeMeter.</li>
@@ -60,12 +66,12 @@ li{margin:1px 0}
 </ul>
 </div>
 <div class="job">
-<div class="job-head"><span>Talentica Software</span><span>01/2019 – 01/2022</span></div>
-<p class="job-sub">Senior QA Engineer | Pune, India</p>
+<div class="job-head"><span>Talentica Software | Pune, India</span><span>01/2019 – 12/2021</span></div>
+<p class="role-line"><span>Senior QA Engineer</span><span>04/2020 – 12/2021</span></p>
+<p class="role-line"><span>QA Engineer</span><span>01/2019 – 04/2020</span></p>
 <ul>
 <li>Led end-to-end QA engineering for Autodesk products, owning projects from requirement gathering to production release.</li>
 <li>Built scalable automation frameworks from scratch with Cypress and JavaScript to increase test coverage.</li>
-<li>Introduced RAG evaluation protocols using RAGAS to measure context recall, answer relevancy and hallucination risk.</li>
 <li>Automated regression suites with Testim.io and wrote API performance tests with Postman and JMeter.</li>
 <li>Ran functional, sanity, smoke, integration and system testing, and led bug triage meetings.</li>
 <li>Managed and trained a 5-person QA team, establishing testing protocols that improved sprint velocity.</li>
@@ -73,8 +79,9 @@ li{margin:1px 0}
 </ul>
 </div>
 <div class="job">
-<div class="job-head"><span>Emtec Technologies</span><span>01/2017 – 01/2019</span></div>
-<p class="job-sub">Software Test Engineer | Pune, India</p>
+<div class="job-head"><span>Emtec Inc. | Pune, India</span><span>01/2017 – 01/2019</span></div>
+<p class="role-line"><span>Software Test Engineer</span><span>10/2018 – 01/2019</span></p>
+<p class="role-line"><span>Associate Software Test Engineer</span><span>01/2017 – 09/2018</span></p>
 <ul>
 <li>Managed independent QA initiatives for enterprise clients including MARS, MuHu, Orbbo and Compass Mission Data.</li>
 <li>Automated smoke tests with Selenium WebDriver and generated test data with JMeter for core API performance testing.</li>
@@ -83,10 +90,25 @@ li{margin:1px 0}
 </ul>
 </div>
 
-<h2>Education &amp; Certifications</h2>
+<h2>Education</h2>
 <div class="job-head"><span>Pune Institute of Computer Technology</span><span style="font-weight:400">2012 – 2016</span></div>
 <p class="job-sub">BE | Computer Engineering | Pune, India</p>
-<p style="margin-top:3px"><b>Certification:</b> Certified Quality Engineer</p>
+
+<h2>Licenses &amp; Certifications</h2>
+<ul class="certs">
+<li>Integrating AI into the Quality Process — LinkedIn, 2026</li>
+<li>Software Testing Professional — LambdaTest, 2025</li>
+<li>Penetration Testing &amp; Ethical Hacking — LinkedIn, 2026</li>
+<li>Databricks for Data Engineering — LinkedIn, 2026</li>
+<li>Cyber Security — PMI, 2025</li>
+<li>Cyber Security — NASBA, 2025</li>
+<li>CompTIA PenTest+ Prep: Planning &amp; Scoping — LinkedIn, 2023</li>
+<li>Test Automation, Agile Testing, Advanced Cypress — LinkedIn, 2024</li>
+<li>Automation Specialist 1 &amp; 2, Test Design 1 &amp; 2 — Tricentis</li>
+<li>RPA Developer Foundation, Orchestrator — UiPath</li>
+<li>Essential &amp; Advanced e-learning — Automation Anywhere</li>
+<li>Diploma in Software Testing — MindScripts</li>
+</ul>
 
 <h2>Languages</h2>
 <p>English, Hindi, Marathi (Full Professional Proficiency)</p>

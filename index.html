@@ -45,6 +45,7 @@ a:focus-visible{outline:2px solid #4ADE80;outline-offset:3px;border-radius:4px}
 <div style="display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 14px">
 <a href="#skills" class="nav-link">Skills</a>
 <a href="#experience" class="nav-link">Experience</a>
+<a href="#projects" class="nav-link">Projects</a>
 <a href="#education" class="nav-link">Education</a>
 <a href="#contact" class="nav-link">Contact</a>
 <a href="resume/Amit_Gawari_SDET_Resume.pdf" download class="nav-link" style="color: #4ADE80">Résumé ↓</a>
@@ -198,9 +199,23 @@ a:focus-visible{outline:2px solid #4ADE80;outline-offset:3px;border-radius:4px}
 </article>
 </section>
 
+<section id="projects" style="max-width: 1160px; margin: 0 auto; padding: 0 24px 80px; display: flex; flex-direction: column; gap: 32px">
+<div><p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #4ADE80">03 · projects</p><h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 42px); line-height: 1.15">Testing this site, in public</h2></div>
+<article class="card" style="padding: 28px">
+<h3>Portfolio quality suite · Playwright + TypeScript</h3>
+<p class="lede">AI-assisted test automation, reviewed by a human.</p>
+<p style="margin: 0; color: #C9D6D1; max-width: 760px">A Playwright and TypeScript suite that tests this site on every push: 30 tests across HTTP checks, desktop Chrome and a Pixel 7, covering navigation, links, accessibility, SEO, layout, visual regression and performance. It caught 3 real bugs on this page, and I've left them visible in the live report as bugs caught. AI drafted the suite; reviewing its results exposed two bugs in the tests themselves, including one that passed for the wrong reason.</p>
+<div class="chips"><span class="key">Playwright</span><span>TypeScript</span><span>Page Object Model</span><span>axe-core</span><span>GitHub Actions</span><span>GitHub Pages</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px">
+<a href="https://iamitgawari.github.io/portfolio-playwright-tests/" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #4ADE80; color: #06210F; font-weight: 600; border-radius: 8px">Live test report</a>
+<a href="https://github.com/iamitgawari/portfolio-playwright-tests" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1px solid #2C3A36; color: #E6EDEA; border-radius: 8px">Code on GitHub</a>
+</div>
+</article>
+</section>
+
 <section id="education" style="background: #0E1412; border-top: 1px solid #1F2A27; border-bottom: 1px solid #1F2A27">
 <div style="max-width: 1160px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 32px">
-<div><p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #4ADE80">03 · education</p><h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 42px); line-height: 1.15">Education, certifications &amp; languages</h2></div>
+<div><p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #4ADE80">04 · education</p><h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 42px); line-height: 1.15">Education, certifications &amp; languages</h2></div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 16px">
 <div style="background: #111816; border: 1px solid #1F2A27; border-radius: 12px; padding: 24px">
 <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #4ADE80">2012 — 2016</p>
@@ -236,7 +251,7 @@ a:focus-visible{outline:2px solid #4ADE80;outline-offset:3px;border-radius:4px}
 </section>
 
 <section id="contact" style="max-width: 1160px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #4ADE80">04 · contact</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #4ADE80">05 · contact</p>
 <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 5vw, 56px); line-height: 1.1; max-width: 820px">Need someone to own quality — from test strategy to LLM evaluation?</h2>
 <p style="margin: 0; color: #A3B3AD; font-size: 17px; max-width: 620px">I’m happy to talk about SDET, QA leadership and AI testing roles.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; font-family: 'JetBrains Mono', monospace; font-size: 14px">
